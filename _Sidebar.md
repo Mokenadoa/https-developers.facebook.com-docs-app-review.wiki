@@ -1,0 +1,1 @@
+https://github.com/Mokenadoa/https-developers.facebook.com-docs-app-review/issues/templates/edit
